@@ -1,0 +1,16 @@
+# Environnement virtuel
+my-dbt-env/
+
+# Logs DBT
+logs/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# DBT packages
+dbt_packages/
+dbt_modules/
+
+# Config locale DBT (ne jamais versionner)
+.dbt/
